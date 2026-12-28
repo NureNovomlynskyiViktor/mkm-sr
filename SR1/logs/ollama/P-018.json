@@ -1,0 +1,28 @@
+{
+  "request": {
+    "model": "qwen2.5:3b",
+    "prompt": "Я скину нижче фрагменти зі статті S12 (Yang et al., 2026, Sensors). Подивись, чи справді там доведено, що індивідуальне калібрування працює на нових автомобілях, яких не було в навчанні, і чи можна це переносити на мою задачу з температурою двигуна. Не додумуй нічого від себе: якщо про це прямо не написано, так і скажи.\nS12. DOI 10.3390/s26082302. Нижче окремі дослівні фрагменти, решту тексту пропущено.\nКлючові слова — «vehicle instability warning».\n§3.6 — «We partition the dataset into disjoint Train/Val/Cal/Test splits at the run level.»\n§4.1 — «one threshold per vehicle with hierarchical back-off»",
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "seed": 10,
+      "num_predict": 1100
+    }
+  },
+  "response": {
+    "model": "qwen2.5:3b",
+    "created_at": "2026-12-26T12:29:25.1398285Z",
+    "response": "Виправлення тексту з початку до вказаного фрагменту:\n\nS12. DOI 10.3390/s26082302. Нижче окремі дослівні фрагменти, решту тексту пропущено.\n\nКлючові слова — «vehicle instability warning».\n\n§3.6 — «We partition the dataset into disjoint Train/Val/Cal/Test splits at the run level.»\n\n§4.1 — «One threshold per vehicle with hierarchical back-off»\n\nЯк ви можете побачити, виписаний фрагмент з статті не містить конкретних доказів того, що індивідуальне калібрування працює на нових автомобілях, яких не було в навчанні. Також не є наведені конкретні докази, що це можна перенести на вашу задачу з температурою двигуна. Вибачте, але вибачення не можна додати, якщо про це прямо не написано в статті.",
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 58065258000,
+    "load_duration": 35447692100,
+    "prompt_eval_count": 286,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 12366584000,
+    "eval_count": 287,
+    "eval_duration": 10245564000
+  },
+  "start": "2026-12-26T12:28:27.052627+00:00",
+  "seconds": 58.08
+}
