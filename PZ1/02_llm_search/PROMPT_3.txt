@@ -1,0 +1,113 @@
+ROLE
+Act as a skeptical senior reviewer from a top-tier software engineering venue.
+
+INPUT
+### R1. Маскування тривалих відхилень
+
+Як змінюється частка пропущених точок усередині події залежно від відношення тривалості відхилення L до довжини вікна W?
+
+- **Значення.** Перше спрацювання може приховати подальшу втрату чутливості.
+- **Можлива прогалина** — емпірична.
+- **Ключові слова** — sliding window, rolling z-score, sustained anomaly, level shift, persistent fault.
+- **Пошуковий запит** — `("sliding window" OR "rolling z-score") AND ("sustained anomaly" OR "level shift" OR "persistent fault") AND (masking OR contamination OR absorption)`.
+- **Потрібні докази.** Знайти досліди зі зміною L і W, фіксованою амплітудою, зіставними порогами й оцінкою кожної точки всередині події.
+- **Що спростує припущення.** Уже наведено зіставні криві якості за L/W для відповідних температурних сигналів та способів оновлення.
+
+### R2. Оновлення еталона під час тривоги
+
+Коли тимчасове припинення оновлення вікна зберігає чутливість, а коли спричиняє залишкові тривоги?
+
+- **Значення.** Правило оновлення може впливати і на початок, і на завершення тривоги.
+- **Можлива прогалина** — порівняльна.
+- **Ключові слова** — online anomaly detection, streaming fault detection, selective update, model freezing, window contamination.
+- **Пошуковий запит** — `("online anomaly detection" OR "streaming fault detection") AND ("selective update" OR "model freezing" OR "window contamination") AND (recovery OR adaptation)`.
+- **Потрібні докази.** Зіставити безперервне оновлення, пропуск підозрілих точок і відновлення після події.
+- **Що спростує припущення.** Попередні досліди за однакового FPR уже порівняли ці політики за повнотою під час події та часом відновлення.
+
+### R3. Рейтинг за точками й подіями
+
+Чи змінюється порядок методів при переході від частки виявлених точок до частки виявлених подій?
+
+- **Значення.** Одного спрацювання достатньо для реєстрації події, хоча більшість її точок може бути пропущено.
+- **Можлива прогалина** — методична.
+- **Ключові слова** — time series anomaly detection, fault detection, event-wise, range-based, point-wise.
+- **Пошуковий запит** — `("time series anomaly detection" OR "fault detection") AND ("event-wise" OR "range-based") AND ("point-wise" OR ranking)`.
+- **Потрібні докази.** Шукати порівняння на тих самих прогнозах із межами подій і правилами зіставлення.
+- **Що спростує припущення.** На зіставних інтервалах і методах уже оцінено зміни рейтингу за обома схемами.
+
+### R4. Повнота, хибні тривоги й затримка
+
+Як вибір порога впливає на час першого спрацювання за обмеження на FPR?
+
+- **Значення.** Висока повнота не показує, наскільки пізно надійшла тривога.
+- **Можлива прогалина** — методична.
+- **Ключові слова** — anomaly detection, detection delay, time to detection, false positive rate, false alarms.
+- **Пошуковий запит** — `(vehicle OR automotive OR engine) AND "anomaly detection" AND ("detection delay" OR "time to detection") AND ("false positive rate" OR "false alarms")`.
+- **Потрібні докази.** Виписати пороги, повноту, FPR, затримку й правило обліку пропущених подій.
+- **Що спростує припущення.** Існує порівняння на однакових даних за спільного бюджету хибних тривог із явним обліком пропусків.
+
+### R5. Переходи між режимами двигуна
+
+Як відрізняється FPR у перехідних і сталих режимах за одного порога?
+
+- **Значення.** Середня FPR може приховати концентрацію помилок під час прогрівання або зміни навантаження.
+- **Можлива прогалина** — контекстна.
+- **Ключові слова** — OBD-II, operating mode, transient operation, false alarms, false positives.
+- **Пошуковий запит** — `(engine OR "OBD-II") AND ("operating mode" OR "transient operation" OR warm-up) AND ("false alarms" OR "false positives")`.
+- **Потрібні докази.** Потрібні межі режимів, розмітка справних відрізків та окремі знаменники для FPR.
+- **Що спростує припущення.** У роботах уже є роздільні оцінки для відповідних режимів, сигналів і детекторів.
+
+### R6. Мінімальний набір датчиків
+
+Що дає додавання обертів і швидкості до температури за незмінного способу оцінювання?
+
+- **Значення.** Кожен додатковий сигнал потребує отримання та синхронізації.
+- **Можлива прогалина** — експериментальна.
+- **Ключові слова** — OBD-II, vehicle telemetry, sensor selection, context-aware, fault detection, anomaly detection.
+- **Пошуковий запит** — `("OBD-II" OR "vehicle telemetry") AND ("sensor selection" OR ablation OR "context-aware") AND ("fault detection" OR "anomaly detection")`.
+- **Потрібні докази.** Знайти послідовне додавання каналів на тих самих поїздках і поділ на навчальні й тестові поїздки.
+- **Що спростує припущення.** Вже виконано зіставний аналіз окремого внеску цих сигналів за фіксованого FPR.
+
+### R7. Пропуски та нерівномірність вимірювань
+
+Як змінюються результати вікон за кількістю точок і за фізичним часом при втраті відліків?
+
+- **Значення.** Вікно однакової кількості відліків може охоплювати різну тривалість.
+- **Можлива прогалина** — стійкість до якості даних.
+- **Ключові слова** — vehicle telemetry, OBD-II, irregular sampling, packet loss, anomaly detection, fault detection.
+- **Пошуковий запит** — `("vehicle telemetry" OR "OBD-II") AND ("irregular sampling" OR "packet loss" OR jitter) AND ("anomaly detection" OR "fault detection")`.
+- **Потрібні докази.** Знайти контрольоване внесення пропусків із фіксованими часовими мітками подій та порівнянням двох типів вікон.
+- **Що спростує припущення.** Аналогічне дослідження вже розділяє вплив частоти пропусків, інтерполяції та типу вікна.
+
+### R8. Перенесення з модельних даних на реальні
+
+Чи зберігається рейтинг детекторів під час переходу від штучних відхилень до підтверджених несправностей?
+
+- **Значення.** Пілот на 232 точках не дає підстав прогнозувати якість на реальному автомобілі.
+- **Можлива прогалина** — зовнішня валідність.
+- **Ключові слова** — fault injection, synthetic anomalies, real faults, field data.
+- **Пошуковий запит** — `(automotive OR engine) AND ("fault injection" OR "synthetic anomalies") AND ("real faults" OR "field data") AND detection`.
+- **Потрібні докази.** Перевірити походження міток, типи несправностей та наявність незалежного набору з реальними подіями.
+- **Що спростує припущення.** Уже зіставлено ті самі детектори та типи відхилень за незалежними мітками без повторного підбору порогів на тесті.
+
+
+TASK
+Try to show why each supposed gap may be invalid, trivial, already solved, too broad, too
+narrow, or merely engineering.
+
+For each:
+1. hidden assumptions;
+2. alternative terminology;
+3. adjacent communities;
+4. evidence that would disprove novelty;
+5. classify: scientific problem / engineering problem / product feature / educational
+intervention / methodological issue;
+6. stronger formulation.
+
+OUTPUT
+Candidate gap | Why it may be false | What to search | What would falsify it | Stronger
+formulation
+
+RULES
+Do not invent references.
+Mark memory-based suggestions UNVERIFIED.

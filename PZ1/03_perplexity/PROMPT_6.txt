@@ -1,0 +1,18 @@
+Analyze recent scholarly sources about:
+Detection of sustained deviations in automotive engine sensor time series (2024–2026). Compare continuous and selective reference updates, masking during a sustained fault, and recovery after a legitimate operating-mode change at comparable false-positive rates. Separate automotive evidence from other domains and distinguish fault recovery from adaptation to a new normal mode. Starting points: https://arxiv.org/abs/2511.15339 , https://doi.org/10.1007/s10462-024-10995-w , https://arxiv.org/abs/2603.25955 , https://arxiv.org/abs/2611.23761 , https://doi.org/10.36001/phme.2026.v9i1.4927 . Include direct links and section or page for explicit statements where available. If only an abstract is available, state this and do not infer explicit future work.
+
+Focus on:
+- limitations;
+- threats to validity;
+- future work;
+- open challenges;
+- unanswered questions;
+- conflicting findings;
+- missing populations;
+- missing datasets;
+- missing benchmarks;
+- methodological weaknesses.
+
+OUTPUT
+Source | Limitation | Future work | Gap type | Explicit/Infered | Evidence strength | Potential
+Master's direction

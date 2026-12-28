@@ -1,0 +1,16 @@
+A review or earlier study suggests:
+G-B. Use STREAM-VAE (https://arxiv.org/abs/2511.15339, conclusion) as a starting point. Check whether anomaly decision thresholds calibrated on one set of vehicles transfer to unseen vehicles without recalibration. Look for automotive sensor studies comparing frozen versus vehicle-specific thresholds with the same trained model, vehicle-disjoint splits, per-vehicle false alarm rates and event recall. Check EngineAD (https://arxiv.org/abs/2603.25955) as a candidate. Distinguish threshold portability from model transfer and from within-vehicle evaluation. Verify dates and separate preprints from peer-reviewed papers. Verify title, authors and DOI or stable URL for each paper. Cite the relevant section or table. Mark inaccessible details UNKNOWN. Do not infer absence from snippets.
+
+Search for later peer-reviewed work, especially 2025–2026, that may already address it.
+
+For every later study:
+- what part it addresses;
+- what remains unresolved;
+- classify:
+OPEN
+PARTIALLY CLOSED
+SUBSTANTIALLY CLOSED
+REFORMULATED
+
+Final assessment:
+"Current status of the gap: ..."

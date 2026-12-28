@@ -1,0 +1,26 @@
+Search scholarly literature from 2024–2026 concerning:
+In streaming sensor time series, selective or gated baseline updates during suspected anomalies improve detection of sustained level shifts compared with continuous updates at comparable false-positive rates, without increasing recovery time after a legitimate operating-mode change. Prioritize automotive engine telemetry. Clearly separate other domains, synthetic injections and independently labeled real faults.
+
+Determine whether literature shows:
+A. broad agreement;
+B. conditional agreement;
+C. contradictory evidence;
+D. insufficient evidence.
+Find:
+- positive effects;
+- negative effects;
+- null effects;
+- context-dependent effects.
+
+For each study:
+Study | Context | Sample | Method | Metric | Effect | Finding | Limitations | DOI/link
+
+Then create:
+SUPPORTING cluster
+CONTRADICTING cluster
+NULL/UNCERTAIN cluster
+
+Consider population, model, dataset, task, metric, design, duration, statistical power.
+
+Finish:
+"The contradictory-evidence gap can/cannot currently be defended because..."

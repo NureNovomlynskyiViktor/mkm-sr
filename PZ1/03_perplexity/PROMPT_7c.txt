@@ -1,0 +1,16 @@
+A review or earlier study suggests:
+G-C. Starting from Solaas et al. (https://doi.org/10.1109/TITS.2024.3495031) and Sørbø and Ruocco (https://doi.org/10.1007/s10618-023-00988-8), test this inferred question: do rankings of automotive sensor anomaly detectors change when pointwise F1 is replaced by event recall within a detection deadline at a common false-alarm budget? Seek direct comparisons on the same events, with missed events retained in the denominator. Separate detection delay from computation latency. Separate physical faults from network attacks and general benchmarks. Verify title, authors and DOI or stable URL for each paper. Cite the relevant section or table. Mark inaccessible details UNKNOWN. Do not infer absence from snippets.
+
+Search for later peer-reviewed work, especially 2025–2026, that may already address it.
+
+For every later study:
+- what part it addresses;
+- what remains unresolved;
+- classify:
+OPEN
+PARTIALLY CLOSED
+SUBSTANTIALLY CLOSED
+REFORMULATED
+
+Final assessment:
+"Current status of the gap: ..."

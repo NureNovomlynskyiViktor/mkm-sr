@@ -1,0 +1,54 @@
+ROLE
+Act as a senior research methodologist, software engineering researcher, and Master's thesis supervisor.
+
+CONTEXT
+I am a Master's student in Software Engineering.
+I need to define a defensible research topic for my Master's thesis.
+
+MY INTEREST PROFILE
+Я навчаюся в магістратурі за спеціальністю «Інженерія програмного забезпечення». Мене цікавлять технології IoT, обробка часових рядів, машинне навчання та програмні системи моніторингу технічного стану автомобілів.
+
+Мене цікавить проблема розмежування аномальних показників автомобільних датчиків і природних змін параметрів під час експлуатації автомобіля. Зокрема, хочу дослідити вплив зміни режимів роботи двигуна на кількість хибних спрацювань, а також здатність методів із ковзним вікном виявляти тривалі відхилення.
+
+Під час виконання бакалаврської кваліфікаційної роботи розробляв програмну систему Autonexis для моніторингу технічного стану автомобіля. Маю досвід роботи з ESP32, REST API, реляційними базами даних і вебзастосунками. Під час попередніх навчальних досліджень ознайомився з методами фіксованих порогів, ковзного Z-score та Isolation Forest.
+
+Маю змодельований одноканальний часовий ряд температури, що містить 232 спостереження, з яких 20 позначено як аномальні. Ці дані можна використати для попередньої перевірки алгоритмів. Для подальшого дослідження планую розглянути відкриті набори автомобільної телеметрії.
+
+Експериментальне дослідження з розробкою програмного прототипу та порівняльним оцінюванням методів за повнотою виявлення аномалій, часткою хибних спрацювань і затримкою виявлення.
+
+Прагну уникати досліджень, що потребують доступу до закритих даних автовиробників, спеціалізованих випробувальних стендів або значних витрат на обладнання.
+
+Обчислення планую виконувати на персональному комп'ютері з відеокартою NVIDIA RTX 3060 Ti (8 ГБ). Основними обмеженнями є доступність розмічених даних автомобільної телеметрії, обчислювальні ресурси та терміни виконання магістерської роботи.
+
+TASK
+Map the current research landscape around my interests.
+
+Do NOT generate final thesis topics yet.
+
+Please:
+1. identify 5–8 research subdomains;
+2. identify 10–15 important current problems;
+3. distinguish scientific problems from ordinary implementation tasks;
+4. identify emerging trends relevant to 2024–2026;
+5. identify stakeholders;
+6. identify typical datasets, benchmarks and experimental settings;
+7. provide academic terminology and synonyms;
+8. identify adjacent research communities;
+9. propose 8–12 hypotheses about possible research gaps;
+10. for each gap hypothesis state what evidence would verify it.
+
+RULES
+- Do not claim a gap exists without evidence.
+- Do not invent references.
+- If you mention a possible paper, label it UNVERIFIED.
+- Do not expose hidden chain-of-thought.
+- Provide concise evidence-oriented rationales.
+
+OUTPUT
+A. Landscape map
+B. Problem list
+C. Terminology matrix
+D. Emerging directions
+E. Candidate gap hypotheses
+F. Search terms
+G. Questions before topic selection

@@ -1,0 +1,16 @@
+A review or earlier study suggests:
+Cao et al., Revisiting streaming anomaly detection: benchmark and evaluation (https://doi.org/10.1007/s10462-024-10995-w, online November 2024), Sections 6.1–6.2, identify adaptive thresholding and the distinction between group anomalies and concept drift as challenges. The following narrower gap is inferred, not a claim by Cao et al.: in automotive engine sensor streams, comparative evidence may be limited on continuous versus selective reference-window updates for sustained level shifts at matched false-positive rates, jointly measuring within-event recall and adaptation time after a legitimate operating-mode transition. Assess the two outcomes separately. Distinguish adaptation to a new normal regime from recovery after a fault ends. Include DOI or stable link and the relevant section for each study, separating adjacent domains and unreviewed preprints from direct peer-reviewed evidence.
+
+Search for later peer-reviewed work, especially 2025–2026, that may already address it.
+
+For every later study:
+- what part it addresses;
+- what remains unresolved;
+- classify:
+OPEN
+PARTIALLY CLOSED
+SUBSTANTIALLY CLOSED
+REFORMULATED
+
+Final assessment:
+"Current status of the gap: ..."
